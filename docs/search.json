@@ -4,7 +4,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "Deep Work\n\n\n\nbook-reflection\n\n\n\nWhat Cal Newport’s Deep Work means for doing data science.\n\n\n\n\n\nNov 30, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Hugging Face Model Popular? Building a Dataset of the 3,000 Most Downloaded Models\n\n\n\ndata-curation\n\napis\n\npandas\n\n\n\nTwo free APIs, three scripts, and a dataset of which models people actually use.\n\n\n\n\n\nNov 4, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Pixels to a DataFrame: Using Pretrained YOLO to Structure a Sports Frame\n\n\n\ncomputer-vision\n\npandas\n\n\n\nA simple way to turn images into data!\n\n\n\n\n\nOct 16, 2026\n\n\nWill Westover\n\n\n\n\n\nNo matching items"
+    "text": "Deep Work and the Few Good Hours in My Day\n\n\n\nbook-reflection\n\n\n\nWhat Cal Newport’s Deep Work means for doing data science.\n\n\n\n\n\nNov 30, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Hugging Face Model Popular? Building a Dataset of the 3,000 Most Downloaded Models\n\n\n\ndata-curation\n\napis\n\npandas\n\n\n\nTwo free APIs, three scripts, and a dataset of which models people actually use.\n\n\n\n\n\nNov 4, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Pixels to a DataFrame: Using Pretrained YOLO to Structure a Sports Frame\n\n\n\ncomputer-vision\n\npandas\n\n\n\nA simple way to turn images into data!\n\n\n\n\n\nOct 16, 2026\n\n\nWill Westover\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -72,56 +72,56 @@
   {
     "objectID": "posts/deep-work-reflection/index.html",
     "href": "posts/deep-work-reflection/index.html",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "",
-    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits."
+    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits.\nIn the Introduction, Newport splits work into two kinds. Deep work is hard, focused work with no distractions that pushes what you can do and is hard for someone else to copy. Shallow work is the easy, logistical stuff like email and meetings that you can do while distracted."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#why-i-read-it",
     "href": "posts/deep-work-reflection/index.html#why-i-read-it",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "",
-    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits."
+    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits.\nIn the Introduction, Newport splits work into two kinds. Deep work is hard, focused work with no distractions that pushes what you can do and is hard for someone else to copy. Shallow work is the easy, logistical stuff like email and meetings that you can do while distracted."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#what-i-took-from-it",
     "href": "posts/deep-work-reflection/index.html#what-i-took-from-it",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "What I took from it",
     "text": "What I took from it\nThe idea that stuck with me most is that you only get a few hours of real deep work in a day. Newport cites research from Anders Ericsson showing that even experts top out around four hours of deliberate practice a day, and beginners get closer to one (Rule #1, in the section “Be Lazy”). I get more tired later on, so it makes sense to put my hardest work in the morning and leave the easier stuff for the afternoon. Newport doesn’t say this part, it’s just what I took from it.\nI also think the book fits academia really well, which matters to me since I’m thinking about going into research. This summer I’m doing research on sleep data, and a lot of that will be spending very concentrated time understanding how the mind works. That’s exactly the kind of work Newport is talking about, and I can’t do it in short chunks between other stuff.\nThe other part I liked was Rule #3, “Quit Social Media.” Newport’s point is that you should only keep a tool if its benefits clearly outweigh what it costs your attention, not just because it has some benefit."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
     "href": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "What it means for data science",
-    "text": "What it means for data science\nIn Chapter 1, Newport says two abilities matter most right now: learning hard things quickly, and producing at a high level. He argues both depend on deep work. I saw this myself this semester in CS 270. We built a neural network, and I really locked in on the math behind how the perceptron works. Afterward I felt a lot more confident talking about how these models work and understanding them. I couldn’t have gotten that from skimming slides or watching a video at 2x speed.\nI think this matters a lot for data science. It’s easy to import a model, call .fit(), and get a number back without knowing what’s going on underneath. That’s fine until something breaks or the results look off, and then the people who actually understand the math are the ones who can figure out why.\nThe shallow side of my week is mostly deciding what I’m going to do and when, and recruiting for full-time jobs. Honestly, the bigger problem is anxiety about the future. I spend so much time planning for later that I can’t focus on what I’m supposed to be doing right now. That’s not shallow work in the email-and-Slack sense, but it does the same thing to my attention.\nI also like that deep work doesn’t mean grinding all day. Newport argues you should end work at a set time and let your mind rest, since you only get a few deep hours anyway (Rule #1, “Be Lazy”). The goal is to focus hard on the important work for part of the day, not to work hard the whole day."
+    "text": "What it means for data science\nIn Chapter 1, Newport says two abilities matter most right now: learning hard things quickly, and producing at a high level. He argues both depend on deep work. I saw this myself this semester in CS 270. We built a neural network, and I really locked in on the math behind how the perceptron works. Afterward I felt a lot more confident talking about how these models work and understanding them. I couldn’t have gotten that from skimming slides or watching a video at 2x speed.\nI see the same thing in data science. For my STAT 386 final project I’m working with about 93,000 Hacker News job posts, labeling each one by role and checking if those labels are right. When I compared simple keyword rules to a classifier, they only agreed on role about half the time. Figuring out why isn’t something I can do half paying attention, and if I get it wrong every chart after that is wrong too.\nThe shallow side of my week is mostly deciding what I’m going to do and when, and recruiting for full-time jobs. Honestly, the bigger problem is anxiety about the future. I spend so much time planning for later that I can’t focus on what I’m supposed to be doing right now. That’s not shallow work in the email-and-Slack sense, but it does the same thing to my attention.\nI also like that deep work doesn’t mean grinding all day. Newport argues you should end work at a set time and let your mind rest, since you only get a few deep hours anyway (Rule #1, “Be Lazy”). The goal is to focus hard on the important work for part of the day, not to work hard the whole day."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#what-im-changing",
     "href": "posts/deep-work-reflection/index.html#what-im-changing",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "What I’m changing",
-    "text": "What I’m changing\nI’m making three changes.\nFirst, I’m going to use AI and other tools to help plan out my week. Since planning is where a lot of my anxiety and time goes, handing off some of it should free me up. In Rule #4, Newport argues for scheduling every minute of your day. I’m not going that far, but I want a plan made once at the start of the week so I’m not re-deciding it every day.\nSecond, I’m going to work out in the morning so my mind is awake before I start my most important work.\nThird, I’m always going to do the hardest thing first. That’s how I want to use the few deep hours I get, instead of spending them on whatever is easiest to start.\nA normal week would look something like this: work out, do the hard work, take a lunch break with a friend, grind out the rest of the homework in the afternoon, then relax at night. Having the evening off is part of the plan too. Newport’s “shutdown ritual” in Rule #1 is about ending work at a set point so your mind can actually rest, and that’s what I want my nights to be."
+    "text": "What I’m changing\nI’m making three changes.\nFirst, I’m going to use AI and other tools to help plan out my week. Since planning is where a lot of my anxiety and time goes, handing off some of it should free me up. In Rule #4, Newport argues for scheduling every minute of your day. I’m not going that far, but I want a plan made once at the start of the week so I’m not re-deciding it every day.\nSecond, I’m going to work out in the morning so my mind is awake before I start my most important work.\nThird, I’m always going to do the hardest thing first. That way my best energy goes to the work that needs it, not whatever is easiest to start.\nA normal week would look something like this: work out, do the hard work, take a lunch break with a friend, grind out the rest of the homework in the afternoon, then relax at night. Having the evening off is part of the plan too. Newport’s “shutdown ritual” in Rule #1 is about ending work at a set point so your mind can actually rest, and that’s what I want my nights to be."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#where-i-disagree",
     "href": "posts/deep-work-reflection/index.html#where-i-disagree",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "Where I disagree",
     "text": "Where I disagree\nEven though the academic examples fit my situation, they’re also where I disagree with the book the most. Most of Newport’s examples are professors, authors, and people coming up with new ideas, like Donald Knuth avoiding email so he can focus on his books. But most people aren’t coming up with novel ideas, and they’re still doing important work. Newport does bring up Ric Furrer, a blacksmith, in Chapter 3 to show that craft work can be deep too, but most of the book is aimed at elite knowledge workers.\nI think it could have been generalized better. A lot of data science work isn’t novel at all. It’s cleaning data, checking that a pipeline didn’t break, or making sure a number in a report is actually right. That work still takes real focus, and getting it wrong matters. I wish the book spent more time on people doing that kind of work, since that’s what most of us will actually be doing."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#a-month-from-now",
     "href": "posts/deep-work-reflection/index.html#a-month-from-now",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "A month from now",
     "text": "A month from now\nI’ll know if this worked in two ways. I should have more free time in my day, and I should understand my classes better, which will show up on my exams.\nI also think it’s important to recognize that not everything needs intense focus. Answering a message or picking a time for a meeting doesn’t need a deep work session, and treating it like it does just wastes the few deep hours I have. In Chapter 3, Newport argues that a deep life is a good life, and that’s the part I want to hold onto. I want to live a meaningful life, and for me that means making life better for other people. That will take going places mentally that other people haven’t explored yet, and I don’t think I can get there without learning how to focus."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#references",
     "href": "posts/deep-work-reflection/index.html#references",
-    "title": "Deep Work",
+    "title": "Deep Work and the Few Good Hours in My Day",
     "section": "References",
     "text": "References\nNewport, C. (2016). Deep Work: Rules for Focused Success in a Distracted World. Grand Central Publishing."
   },

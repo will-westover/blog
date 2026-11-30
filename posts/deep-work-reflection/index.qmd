@@ -1,5 +1,5 @@
 ---
-title: "Deep Work"
+title: "Deep Work and the Few Good Hours in My Day"
 categories: [book-reflection]
 description: "What Cal Newport's Deep Work means for doing data science."
 author: "Will Westover"
@@ -9,6 +9,8 @@ date: 2026-11-30
 ## Why I read it
 
 I picked [*Deep Work*](https://calnewport.com/deep-work-rules-for-focused-success-in-a-distracted-world/) by Cal Newport because I've always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits.
+
+In the Introduction, Newport splits work into two kinds. Deep work is hard, focused work with no distractions that pushes what you can do and is hard for someone else to copy. Shallow work is the easy, logistical stuff like email and meetings that you can do while distracted.
 
 ## What I took from it
 
@@ -22,7 +24,7 @@ The other part I liked was Rule #3, "Quit Social Media." Newport's point is that
 
 In Chapter 1, Newport says two abilities matter most right now: learning hard things quickly, and producing at a high level. He argues both depend on deep work. I saw this myself this semester in CS 270. We built a neural network, and I really locked in on the math behind how the perceptron works. Afterward I felt a lot more confident talking about how these models work and understanding them. I couldn't have gotten that from skimming slides or watching a video at 2x speed.
 
-I think this matters a lot for data science. It's easy to import a model, call `.fit()`, and get a number back without knowing what's going on underneath. That's fine until something breaks or the results look off, and then the people who actually understand the math are the ones who can figure out why.
+I see the same thing in data science. For my STAT 386 final project I'm working with about 93,000 Hacker News job posts, labeling each one by role and checking if those labels are right. When I compared simple keyword rules to a classifier, they only agreed on role about half the time. Figuring out why isn't something I can do half paying attention, and if I get it wrong every chart after that is wrong too.
 
 The shallow side of my week is mostly deciding what I'm going to do and when, and recruiting for full-time jobs. Honestly, the bigger problem is anxiety about the future. I spend so much time planning for later that I can't focus on what I'm supposed to be doing right now. That's not shallow work in the email-and-Slack sense, but it does the same thing to my attention.
 
@@ -36,7 +38,7 @@ First, I'm going to use AI and other tools to help plan out my week. Since plann
 
 Second, I'm going to work out in the morning so my mind is awake before I start my most important work.
 
-Third, I'm always going to do the hardest thing first. That's how I want to use the few deep hours I get, instead of spending them on whatever is easiest to start.
+Third, I'm always going to do the hardest thing first. That way my best energy goes to the work that needs it, not whatever is easiest to start.
 
 A normal week would look something like this: work out, do the hard work, take a lunch break with a friend, grind out the rest of the homework in the afternoon, then relax at night. Having the evening off is part of the plan too. Newport's "shutdown ritual" in Rule #1 is about ending work at a set point so your mind can actually rest, and that's what I want my nights to be.
 
