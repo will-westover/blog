@@ -46,6 +46,12 @@ Even though the academic examples fit my situation, they're also where I disagre
 
 I think it could have been generalized better. A lot of data science work isn't novel at all. It's cleaning data, checking that a pipeline didn't break, or making sure a number in a report is actually right. That work still takes real focus, and getting it wrong matters. I wish the book spent more time on people doing that kind of work, since that's what most of us will actually be doing.
 
+## A month from now
+
+I'll know if this worked in two ways. I should have more free time in my day, and I should understand my classes better, which will show up on my exams.
+
+I also think it's important to recognize that not everything needs intense focus. Answering a message or picking a time for a meeting doesn't need a deep work session, and treating it like it does just wastes the few deep hours I have. In Chapter 3, Newport argues that a deep life is a good life, and that's the part I want to hold onto. I want to live a meaningful life, and for me that means making life better for other people. That will take going places mentally that other people haven't explored yet, and I don't think I can get there without learning how to focus.
+
 ## References
 
 Newport, C. (2016). *Deep Work: Rules for Focused Success in a Distracted World*. Grand Central Publishing.
