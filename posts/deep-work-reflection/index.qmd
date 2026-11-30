@@ -8,7 +8,15 @@ date: 2026-11-30
 
 ## Why I read it
 
+I picked [*Deep Work*](https://calnewport.com/deep-work-rules-for-focused-success-in-a-distracted-world/) by Cal Newport because I've always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits.
+
 ## What I took from it
+
+The idea that stuck with me most is that you only get a few hours of real deep work in a day. Newport cites research from Anders Ericsson showing that even experts top out around four hours of deliberate practice a day, and beginners get closer to one (Rule #1, in the section "Be Lazy"). I get more tired later on, so it makes sense to put my hardest work in the morning and leave the easier stuff for the afternoon. Newport doesn't say this part, it's just what I took from it.
+
+I also think the book fits academia really well, which matters to me since I'm thinking about going into research. This summer I'm doing research on sleep data, and a lot of that will be spending very concentrated time understanding how the mind works. That's exactly the kind of work Newport is talking about, and I can't do it in short chunks between other stuff.
+
+The other part I liked was Rule #3, "Quit Social Media." Newport's point is that you should only keep a tool if its benefits clearly outweigh what it costs your attention, not just because it has some benefit.
 
 ## What it means for data science
 

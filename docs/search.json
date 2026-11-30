@@ -70,11 +70,25 @@
     "text": "Conclusion and next steps\nWe went from a photo to a table: run a pretrained YOLO model on the image, pull the detections into a DataFrame, filter by class and confidence, and plot the results. Once the frame is a DataFrame, all of the usual pandas tools apply. You can count players, find who is closest to the ball, or measure how spread out a team is. Run the model on every frame of a video and stack the DataFrames, and you can start tracking how players move.\nTry it yourself: Feel free to use this code and run the model yourself! It should work really well for most sports since most sports have a ball and players.\n\nFurther reading\n\nUltralytics YOLOv8 documentation\nWorking with YOLO prediction results\nThe COCO dataset and its 80 classes\nHomography"
   },
   {
+    "objectID": "posts/deep-work-reflection/index.html",
+    "href": "posts/deep-work-reflection/index.html",
+    "title": "Deep Work",
+    "section": "",
+    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits."
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#why-i-read-it",
+    "href": "posts/deep-work-reflection/index.html#why-i-read-it",
+    "title": "Deep Work",
+    "section": "",
+    "text": "I picked Deep Work by Cal Newport because I’ve always been interested in getting better at focusing, and I wanted a more logical approach to it than just trying harder. I also struggle to focus sometimes, so I wanted to see if anything in the book could actually change my habits."
+  },
+  {
     "objectID": "posts/deep-work-reflection/index.html#what-i-took-from-it",
     "href": "posts/deep-work-reflection/index.html#what-i-took-from-it",
     "title": "Deep Work",
     "section": "What I took from it",
-    "text": "What I took from it"
+    "text": "What I took from it\nThe idea that stuck with me most is that you only get a few hours of real deep work in a day. Newport cites research from Anders Ericsson showing that even experts top out around four hours of deliberate practice a day, and beginners get closer to one (Rule #1, in the section “Be Lazy”). I get more tired later on, so it makes sense to put my hardest work in the morning and leave the easier stuff for the afternoon. Newport doesn’t say this part, it’s just what I took from it.\nI also think the book fits academia really well, which matters to me since I’m thinking about going into research. This summer I’m doing research on sleep data, and a lot of that will be spending very concentrated time understanding how the mind works. That’s exactly the kind of work Newport is talking about, and I can’t do it in short chunks between other stuff.\nThe other part I liked was Rule #3, “Quit Social Media.” Newport’s point is that you should only keep a tool if its benefits clearly outweigh what it costs your attention, not just because it has some benefit."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
