@@ -4,7 +4,7 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "What Makes a Hugging Face Model Popular? Building a Dataset of the 3,000 Most Downloaded Models\n\n\n\ndata-curation\n\napis\n\npandas\n\n\n\nTwo free APIs, three scripts, and a dataset of which models people actually use.\n\n\n\n\n\nNov 4, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Pixels to a DataFrame: Using Pretrained YOLO to Structure a Sports Frame\n\n\n\ncomputer-vision\n\npandas\n\n\n\nA simple way to turn images into data!\n\n\n\n\n\nOct 16, 2026\n\n\nWill Westover\n\n\n\n\n\nNo matching items"
+    "text": "Deep Work\n\n\n\nbook-reflection\n\n\n\nWhat Cal Newport’s Deep Work means for doing data science.\n\n\n\n\n\nNov 30, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Makes a Hugging Face Model Popular? Building a Dataset of the 3,000 Most Downloaded Models\n\n\n\ndata-curation\n\napis\n\npandas\n\n\n\nTwo free APIs, three scripts, and a dataset of which models people actually use.\n\n\n\n\n\nNov 4, 2026\n\n\nWill Westover\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Pixels to a DataFrame: Using Pretrained YOLO to Structure a Sports Frame\n\n\n\ncomputer-vision\n\npandas\n\n\n\nA simple way to turn images into data!\n\n\n\n\n\nOct 16, 2026\n\n\nWill Westover\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html",
@@ -68,6 +68,41 @@
     "title": "From Pixels to a DataFrame: Using Pretrained YOLO to Structure a Sports Frame",
     "section": "Conclusion and next steps",
     "text": "Conclusion and next steps\nWe went from a photo to a table: run a pretrained YOLO model on the image, pull the detections into a DataFrame, filter by class and confidence, and plot the results. Once the frame is a DataFrame, all of the usual pandas tools apply. You can count players, find who is closest to the ball, or measure how spread out a team is. Run the model on every frame of a video and stack the DataFrames, and you can start tracking how players move.\nTry it yourself: Feel free to use this code and run the model yourself! It should work really well for most sports since most sports have a ball and players.\n\nFurther reading\n\nUltralytics YOLOv8 documentation\nWorking with YOLO prediction results\nThe COCO dataset and its 80 classes\nHomography"
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#what-i-took-from-it",
+    "href": "posts/deep-work-reflection/index.html#what-i-took-from-it",
+    "title": "Deep Work",
+    "section": "What I took from it",
+    "text": "What I took from it"
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
+    "href": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
+    "title": "Deep Work",
+    "section": "What it means for data science",
+    "text": "What it means for data science"
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#what-im-changing",
+    "href": "posts/deep-work-reflection/index.html#what-im-changing",
+    "title": "Deep Work",
+    "section": "What I’m changing",
+    "text": "What I’m changing"
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#where-i-disagree",
+    "href": "posts/deep-work-reflection/index.html#where-i-disagree",
+    "title": "Deep Work",
+    "section": "Where I disagree",
+    "text": "Where I disagree"
+  },
+  {
+    "objectID": "posts/deep-work-reflection/index.html#references",
+    "href": "posts/deep-work-reflection/index.html#references",
+    "title": "Deep Work",
+    "section": "References",
+    "text": "References\nNewport, C. (2016). Deep Work: Rules for Focused Success in a Distracted World. Grand Central Publishing."
   },
   {
     "objectID": "posts/hf-model-popularity/index.html",

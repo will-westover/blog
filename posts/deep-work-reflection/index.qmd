@@ -1,0 +1,21 @@
+---
+title: "Deep Work"
+categories: [book-reflection]
+description: "What Cal Newport's Deep Work means for doing data science."
+author: "Will Westover"
+date: 2026-11-30
+---
+
+## Why I read it
+
+## What I took from it
+
+## What it means for data science
+
+## What I'm changing
+
+## Where I disagree
+
+## References
+
+Newport, C. (2016). *Deep Work: Rules for Focused Success in a Distracted World*. Grand Central Publishing.
