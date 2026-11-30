@@ -95,21 +95,21 @@
     "href": "posts/deep-work-reflection/index.html#what-it-means-for-data-science",
     "title": "Deep Work",
     "section": "What it means for data science",
-    "text": "What it means for data science"
+    "text": "What it means for data science\nIn Chapter 1, Newport says two abilities matter most right now: learning hard things quickly, and producing at a high level. He argues both depend on deep work. I saw this myself this semester in CS 270. We built a neural network, and I really locked in on the math behind how the perceptron works. Afterward I felt a lot more confident talking about how these models work and understanding them. I couldn’t have gotten that from skimming slides or watching a video at 2x speed.\nI think this matters a lot for data science. It’s easy to import a model, call .fit(), and get a number back without knowing what’s going on underneath. That’s fine until something breaks or the results look off, and then the people who actually understand the math are the ones who can figure out why.\nThe shallow side of my week is mostly deciding what I’m going to do and when, and recruiting for full-time jobs. Honestly, the bigger problem is anxiety about the future. I spend so much time planning for later that I can’t focus on what I’m supposed to be doing right now. That’s not shallow work in the email-and-Slack sense, but it does the same thing to my attention.\nI also like that deep work doesn’t mean grinding all day. Newport argues you should end work at a set time and let your mind rest, since you only get a few deep hours anyway (Rule #1, “Be Lazy”). The goal is to focus hard on the important work for part of the day, not to work hard the whole day."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#what-im-changing",
     "href": "posts/deep-work-reflection/index.html#what-im-changing",
     "title": "Deep Work",
     "section": "What I’m changing",
-    "text": "What I’m changing"
+    "text": "What I’m changing\nI’m making three changes.\nFirst, I’m going to use AI and other tools to help plan out my week. Since planning is where a lot of my anxiety and time goes, handing off some of it should free me up. In Rule #4, Newport argues for scheduling every minute of your day. I’m not going that far, but I want a plan made once at the start of the week so I’m not re-deciding it every day.\nSecond, I’m going to work out in the morning so my mind is awake before I start my most important work.\nThird, I’m always going to do the hardest thing first. That’s how I want to use the few deep hours I get, instead of spending them on whatever is easiest to start.\nA normal week would look something like this: work out, do the hard work, take a lunch break with a friend, grind out the rest of the homework in the afternoon, then relax at night. Having the evening off is part of the plan too. Newport’s “shutdown ritual” in Rule #1 is about ending work at a set point so your mind can actually rest, and that’s what I want my nights to be."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#where-i-disagree",
     "href": "posts/deep-work-reflection/index.html#where-i-disagree",
     "title": "Deep Work",
     "section": "Where I disagree",
-    "text": "Where I disagree"
+    "text": "Where I disagree\nEven though the academic examples fit my situation, they’re also where I disagree with the book the most. Most of Newport’s examples are professors, authors, and people coming up with new ideas, like Donald Knuth avoiding email so he can focus on his books. But most people aren’t coming up with novel ideas, and they’re still doing important work. Newport does bring up Ric Furrer, a blacksmith, in Chapter 3 to show that craft work can be deep too, but most of the book is aimed at elite knowledge workers.\nI think it could have been generalized better. A lot of data science work isn’t novel at all. It’s cleaning data, checking that a pipeline didn’t break, or making sure a number in a report is actually right. That work still takes real focus, and getting it wrong matters. I wish the book spent more time on people doing that kind of work, since that’s what most of us will actually be doing."
   },
   {
     "objectID": "posts/deep-work-reflection/index.html#references",
